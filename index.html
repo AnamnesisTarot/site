@@ -303,10 +303,11 @@ textarea{min-height:96px;resize:vertical;clear:both;display:block;background:var
 <div class="band in"><div class="wrap">
 <div class="top"><img src="assets/AnamTarot-SquareMoon.webp" alt="" class="mn"><div class="lab">Intake form</div><h1>Before we meet</h1></div>
 <div class="note"><b>Share only what feels right to you.</b><p>Every question is optional, and you never need to explain why. During our session, you can pause, skip a topic, or stop at any time.</p></div>
-<form id="f">
+<form id="f" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="8487bb08-b758-492e-af86-f2642fd5969e">
 <fieldset><span class="qn">✦</span><div class="two">
-<div><label class="f" for="nm">Your name</label><input id="nm" type="text" autocomplete="name"></div>
-<div><label class="f" for="em">Email you booked with</label><input id="em" type="email" autocomplete="email"></div>
+<div><label class="f" for="nm">Your name</label><input id="nm" name="name" type="text" autocomplete="name"></div>
+<div><label class="f" for="em">Email you booked with</label><input id="em" name="email" type="email" autocomplete="email"></div>
 <div><label class="f" for="bd">Date of your reading</label><input id="bd" name="booked_date" type="date"></div>
 <div><label class="f" for="bt">Time of your reading</label><input id="bt" name="booked_time" type="time" step="900"></div>
 </div></fieldset>
