@@ -410,7 +410,7 @@ const qs=[
 $('#qs').innerHTML=qs.map(([id,q,h,k],i)=>`<fieldset><span class="qn">${rn[i]}</span><legend><small>Question ${rn[i]}</small>${q}</legend>${h?`<p class="help">${h}</p>`:''}${k==='t'?`<textarea id="${id}" aria-label="${esc(q)}"></textarea>`:`<div class="opt">${k.map((o,j)=>`<label><input type="radio" name="${id}" id="${id}_${j}" value="${esc(o)}">${o}</label>`).join('')}</div>${id==='q5'?`<input type="text" id="who" placeholder="Who would you like to hear from?" aria-label="Who would you like to hear from?">`:''}`}</fieldset>`).join('');
 
 const f=$('#f'),done=$('#done');
-const W3F_KEY='PASTE-WEB3FORMS-ACCESS-KEY-HERE'; /* from web3forms.com, sent to anamnesistarot@proton.me */
+const W3F_KEY='8487bb08-b758-492e-af86-f2642fd5969e'; /* from web3forms.com, sent to anamnesistarot@proton.me */
 f.addEventListener('submit',async e=>{
 e.preventDefault();
 const val=id=>{const el=$('#'+id);if(el)return el.value.trim();const r=f.querySelector(`input[name="${id}"]:checked`);return r?r.value:''};
